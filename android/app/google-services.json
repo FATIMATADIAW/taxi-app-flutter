@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091818145785",
+    "project_id": "taxi-app-etudiant",
+    "storage_bucket": "taxi-app-etudiant.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091818145785:android:3ebe6bf19bf0551341df28",
+        "android_client_info": {
+          "package_name": "com.example.taxi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqW7CngHkBKAC--LHP_K-YLoyXID9WgFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
